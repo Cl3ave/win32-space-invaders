@@ -1,0 +1,23 @@
+# Visual Studio
+.vs/
+*.user
+*.VC.db
+*.opendb
+
+# Build output
+Debug/
+Release/
+x64/
+x86/
+obj/
+
+# Binaries
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.log
+
+# Misc
+ipch/
+*.suo
